@@ -11,4 +11,4 @@ AI-powered Smart Career Development and Placement Management Platform.
 ## Run Locally
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/shaiknasreen2219-pixel/CareerPilot-AI.git](https://github.com/shaiknasreen2219-pixel/CareerPilot-AI.git)
+   git clone  pakkana [https://github.com/shaiknasreen2219-pixel/CareerPilot-AI.git](https://github.com/shaiknasreen2219-pixel/CareerPilot-AI.git)
