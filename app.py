@@ -4,7 +4,7 @@ from reportlab.lib.pagesizes import A4
 from reportlab.pdfgen import canvas
 
 app = Flask(__name__)
-users = {"student@gmail.com": "test123"}
+users = {}
 
 @app.route("/", methods=["GET", "POST"])
 def home():
